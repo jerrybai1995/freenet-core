@@ -1,8 +1,4 @@
-# Release-agent deployment
 
-## Token contract address
-
-Solana: `Gp3rD4eMTQfvXywnCQQTNkQLWqfEBqx6PzHu8FkGpump`
 
 > **nova runs TWO gateway processes**, `freenet-gateway` (:31337) and
 > `freenet-gateway-2` (:31338). Only the first has a release-agent. The second
